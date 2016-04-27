@@ -14,8 +14,8 @@ Calcul du temps entre deux loop :
 
 - Commande Python pour récupérer les valeurs :
     * from serial import Serial
-* serial_port = Serial(port='/dev/tty.usbmodem1411',baudrate=9600)
-* serial_port.readline()
-* serial_port.write("c")
+    * serial_port = Serial(port='/dev/tty.usbmodem1411',baudrate=9600)
+    * serial_port.readline()
+    * serial_port.write("c")
 
 Le programme de l’Arduino

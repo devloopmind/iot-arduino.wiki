@@ -3,3 +3,7 @@ Lien pour les drivers (MAC & Windows) de l'Arduino DDcduino UNO => [lien](http:/
 ### TP WI-3
 
 ![](https://github.com/devloopmind/iot-arduino/blob/master/Fichier_000.jpeg)
+
+![](https://github.com/devloopmind/iot-arduino/blob/master/circuit-parallele.png)
+
+![](https://github.com/devloopmind/iot-arduino/blob/master/circuit-parallele.png)

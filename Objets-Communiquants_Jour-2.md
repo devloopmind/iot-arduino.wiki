@@ -13,7 +13,7 @@ Calcul du temps entre deux loop :
 - Installer le module Serial sur Python : http://pyserial.readthedocs.org/en/latest/pyserial.html
 
 - Commande Python pour récupérer les valeurs :
-* from serial import Serial
+** from serial import Serial
 * serial_port = Serial(port='/dev/tty.usbmodem1411',baudrate=9600)
 * serial_port.readline()
 * serial_port.write("c")

@@ -1,9 +1,6 @@
-# TP
+# Installation de Arduino IDE
 
-
-Installation de Arduino IDE
-
-Premier exercice : Faire clignoter la LED
+## Premier TP : Faire clignoter la LED
   Utilisation du programme « 01.BAsics Blink »
   Brancher l’Arduino Mega en USB
   Utiliser le port de l’Arduino Mega (il le reconnait une fois branché) dans Outils > Port

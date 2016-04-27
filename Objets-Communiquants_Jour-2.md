@@ -2,11 +2,10 @@
 
 ### TP 1 : Montage + Allumage de LED
 
-Calcul du temps entre deux loop :
-  inspiré du code du sdz ( lien )
-  leur code nous affiche 4 (micros) sur la Arduino Mega 2560 mais ce temps est le délai entre deux instructions
-  Si on déplace la mesure de tempsFin au début de la boucle et tempsDepart en fin de boucle
-  le code nous affiche maintenant 8 ou 12 (micros)
+- Calcul du temps entre deux loop :
+    * Inspiré du code du sdz ( lien )
+    * Leur code nous affiche 4 (micros) sur la Arduino Mega 2560 mais ce temps est le délai entre deux instructions
+    * Si on déplace la mesure de tempsFin au début de la boucle et tempsDepart en fin de boucle le code nous affiche maintenant 8 ou 12 (micros)
 
 ### TP W1.2
 

@@ -1,3 +1,3 @@
 ### Project - User case
 
-Analyser la direction d'une entité à l'aide des instructions données par une radio-télécommande 
+Récupérer l'instruction donnée par la RC pour analyser le déplacement d'une entité

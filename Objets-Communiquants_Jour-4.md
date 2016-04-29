@@ -18,6 +18,10 @@ Notre récepteur comporte 3 prises à 3 canaux :
 - CH1  0 0 0
 - BATT 0 0 0
 
+Où :
+- CH1 correspond à la direction du volant
+- CH2 correspond à la gachette d'accélération
+
 Branchement vers l'Arduino :
 - La RC et l'antenne récepteur sont couplés grâce à deux puces ayant le même numéro de couplage
 - Un câble part du canaux 1 CH1 vers le pin 6 de l'Arduino

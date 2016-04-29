@@ -11,7 +11,7 @@ Utilisation du TP 2.6 (branchement + programme de base)
 ## Antenne récepteur
 
 - Ajout d'une antenne récepteur à l'Arduino
-![](https://github.com/devloopmind/iot-arduino/blob/master/antenne-rc.png)
+![](https://github.com/devloopmind/iot-arduino/blob/master/antenne-recepteur.png)
 
 Notre récepteur comporte 3 prises à 3 canaux :
 - CH1

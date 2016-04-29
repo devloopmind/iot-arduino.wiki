@@ -8,7 +8,10 @@
 
 ![](https://github.com/devloopmind/iot-arduino/blob/master/schema-rs2.jpeg)
 
-### Code
+### Récupération des données depuis un ordinateur
+- Envoie des données par le port série
+- Depuis l'Arduino on écrit seulement les résultats avec un println
+- Puis depuis l'ordinateur connecté, on fait un read en python
 
 ### mLab
 - Mise en place d'une nouvelle table sur mLab

@@ -16,4 +16,5 @@
 ### mLab
 - Mise en place d'une nouvelle table sur mLab
 - URL : https://mlab.com/databases/project-arduino-rs/collections/direction/?apiKey=LOfDlu3AOFaGioAYucPxA_WUUBMiAxd9
+- API URL : https://api.mlab.com/api/1/databases/project-arduino-rs/collections/direction?apiKey=LOfDlu3AOFaGioAYucPxA_WUUBMiAxd9
 - API : LOfDlu3AOFaGioAYucPxA_WUUBMiAxd9

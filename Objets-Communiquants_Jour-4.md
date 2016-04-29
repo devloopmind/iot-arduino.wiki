@@ -14,11 +14,18 @@ Utilisation du TP 2.6 (branchement + programme de base)
 ![](https://github.com/devloopmind/iot-arduino/blob/master/antenne-recepteur.png)
 
 Notre récepteur comporte 3 prises à 3 canaux :
-- CH1
-- CH2
-- BATT
+- CH2  0 0 0
+- CH1  0 0 0
+- BATT 0 0 0
 
 Branchement vers l'Arduino :
 - La RC et l'antenne récepteur sont couplés grâce à deux puces ayant le même numéro de couplage
-- Un cable part de CH1 vers le pin 7 de l'Arduino
-- Un cable part de CH2 vers le 
+- Un câble part du canaux 1 CH1 vers le pin 6 de l'Arduino
+- Un câble part du canaux 1 CH2 vers le pin 5 de l'Arduino
+- Un câble + part du canaux 2 BATT vers la broche 5V
+- Un câble - part du canaux 3 BATT vers la broche GND
+
+Représentation :
+- CH2  pin5 0 0
+- CH1  pin6 0 0
+- BATT 0 5V GND

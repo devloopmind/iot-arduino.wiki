@@ -23,7 +23,7 @@ Où :
 - CH2 correspond à la gachette d'accélération
 
 Branchement vers l'Arduino :
-- La RC et l'antenne récepteur sont couplés grâce à deux puces ayant le même numéro de couplage
+- La RC et l'antenne récepteur sont couplés grâce à deux puces ayant le même numéro de couplage (26.995 sur la photo ci-dessous)
 ![](https://github.com/devloopmind/iot-arduino/blob/master/puce-rc.png)
 - Un câble part du canaux 1 CH1 vers le pin 6 de l'Arduino
 - Un câble part du canaux 1 CH2 vers le pin 5 de l'Arduino

@@ -24,6 +24,7 @@ Où :
 
 Branchement vers l'Arduino :
 - La RC et l'antenne récepteur sont couplés grâce à deux puces ayant le même numéro de couplage
+![](https://github.com/devloopmind/iot-arduino/blob/master/puce-rc.png)
 - Un câble part du canaux 1 CH1 vers le pin 6 de l'Arduino
 - Un câble part du canaux 1 CH2 vers le pin 5 de l'Arduino
 - Un câble + part du canaux 2 BATT vers la broche 5V
